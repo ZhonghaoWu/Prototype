@@ -1,0 +1,8 @@
+{
+  "jobs": 50,
+  "series_length": 500,
+  "dispatch_seconds": 0.000429752999991706,
+  "completion_wait_seconds": 0.10293109799999911,
+  "throughput_jobs_per_second": 483.74214720817696,
+  "moving_average_sample": 106.504036
+}
