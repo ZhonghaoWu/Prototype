@@ -1,0 +1,2 @@
+# No third-party dependencies are required because the repo ships with
+# lightweight Celery and RQ shims for offline execution.
